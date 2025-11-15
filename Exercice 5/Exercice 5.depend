@@ -1,0 +1,6 @@
+# depslib dependency file v1.0
+1763151076 source:c:\users\brice berno\documents\c++ tp\exercice 5\main.cpp
+	<iostream>
+	<vector>
+	<string>
+
